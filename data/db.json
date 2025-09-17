@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "department_name": "engineer",
+      "password": ""
+    },
+    {
+      "id": 1758036625538,
+      "name": "charlie",
+      "department_name": "finance",
+      "password": "$2b$10$ynmEm1uiPsODPLnSX7Hy3OjLdptE9DA7us5sI0rPRYaQxsFNIBlCy"
+    }
+  ],
+  "userRoles": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "Role1",
+      "roles": ["create_engineer", "update_engineer"]
+    },
+    {
+      "id": 1,
+      "user_id": 1758036625538,
+      "name": "Role1",
+      "roles": ["create_engineer", "update_engineer", "read_engineer"]
+    }
+  ]
+}
